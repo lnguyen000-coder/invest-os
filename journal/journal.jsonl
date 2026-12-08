@@ -632,3 +632,9 @@
 {"ts": "2026-12-04T19:54:46+00:00", "kind": "alert", "symbol": "IREN", "summary": "Price moved -10.0% without an identified material driver", "price": 14.67}
 {"ts": "2026-12-04T19:54:48+00:00", "kind": "alert", "symbol": "ASTS", "summary": "Price moved -6.8% without an identified material driver", "price": 28.3261}
 {"ts": "2026-12-04T19:54:56+00:00", "kind": "alert", "symbol": "NVDA", "summary": "Price moved -7.7% without an identified material driver", "price": 138.9408}
+{"ts": "2026-12-08T00:47:08+00:00", "kind": "alert", "symbol": "DECK", "summary": "Price moved -5.4% without an identified material driver", "price": 75.99}
+{"ts": "2026-12-08T00:47:22+00:00", "kind": "alert", "symbol": "OUST", "summary": "Price moved -5.9% without an identified material driver", "price": 29.64}
+{"ts": "2026-12-08T00:47:33+00:00", "kind": "alert", "symbol": "IREN", "summary": "Price moved -8.4% without an identified material driver", "price": 13.27}
+{"ts": "2026-12-08T00:47:38+00:00", "kind": "alert", "symbol": "TSLA", "summary": "Price moved -10.4% without an identified material driver", "price": 368.12}
+{"ts": "2026-12-08T00:47:39+00:00", "kind": "alert", "symbol": "LULU", "summary": "Price moved -5.5% without an identified material driver", "price": 96.89}
+{"ts": "2026-12-08T00:47:43+00:00", "kind": "alert", "symbol": "NVDA", "summary": "Price moved -5.7% without an identified material driver", "price": 130.87}
