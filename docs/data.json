@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15 08:56 UTC",
+ "generated": "2026-12-16 05:13 UTC",
  "rows": [
   {
    "symbol": "DECK",
@@ -98,11 +98,11 @@
     95.0,
     95.0
    ],
-   "price": 76.06,
+   "price": 73.0,
    "fair_low": 83.35763389295558,
    "fair_base": 214.8294640690047,
    "fair_high": 250.68689052750378,
-   "upside_pct": 182.44736269919102,
+   "upside_pct": 194.28693708082835,
    "last_impact": "neutral",
    "last_memo": "Deckers quietly renewed its backup line of credit \u2014 think of it as renewing a home equity line you almost never actually use. The credit limit went up to $500 million, the expiration was pushed out five years to 2031, and the bank fees got a little cheaper. For a company that alr",
    "risks": [
@@ -120,7 +120,7 @@
      "source": "yfinance"
     }
    ],
-   "position_value": 2738.16,
+   "position_value": 2628.0,
    "thesis_needed": false
   },
   {
@@ -220,11 +220,11 @@
     95.0,
     95.0
    ],
-   "price": 2920.0,
+   "price": 2900.0,
    "fair_low": 437.7382944117157,
    "fair_base": 4818.853516389759,
    "fair_high": 7416.027413762305,
-   "upside_pct": 65.0292300133479,
+   "upside_pct": 66.16736263412962,
    "last_impact": "neutral",
    "last_memo": "Constellation's stock jumped about 6.5% today with no apparent reason \u2014 no earnings, no acquisition news, no management update. For a company like this, where what matters is whether management keeps buying good software businesses at attractive prices and compounding free cash f",
    "risks": [],
@@ -337,11 +337,11 @@
     75.0,
     75.0
    ],
-   "price": 266.59,
+   "price": 262.57,
    "fair_low": 96.65883734293794,
    "fair_base": 180.41891281682078,
    "fair_high": 387.5629220993514,
-   "upside_pct": -32.32345068576436,
+   "upside_pct": -31.287308977864647,
    "last_impact": "neutral",
    "last_memo": "Google's CEO told employees that Waymo\u2014its self-driving car division\u2014might start contributing real money to Alphabet's finances as early as 2027. This is encouraging but vague: no dollar figures were given, and Waymo has been burning cash for years with commercialization always f",
    "risks": [
@@ -359,7 +359,7 @@
      "source": "yfinance"
     }
    ],
-   "position_value": 2932.49,
+   "position_value": 2888.27,
    "thesis_needed": false
   },
   {
@@ -459,11 +459,11 @@
     75.0,
     75.0
    ],
-   "price": 123.62,
-   "fair_low": 33.046545183300545,
-   "fair_base": 54.636220433954705,
-   "fair_high": 118.07236655994804,
-   "upside_pct": -55.80308976382891,
+   "price": 119.22,
+   "fair_low": 32.17154503396721,
+   "fair_base": 53.76122028462137,
+   "fair_high": 117.1973664106147,
+   "upside_pct": -54.905871259334525,
    "last_impact": "neutral",
    "last_memo": "NVIDIA has made what's being called its biggest investment outside the US, partnering with MediaTek \u2014 a major chip company that makes processors for smartphones, cars, and smart devices. The deal could help NVIDIA get its AI software and computing capabilities into many more type",
    "risks": [
@@ -581,11 +581,11 @@
     71.0,
     71.0
    ],
-   "price": 428.19,
+   "price": 422.28,
    "fair_low": 61.18213309513329,
    "fair_base": 99.92549462718983,
    "fair_high": 189.33612869477628,
-   "upside_pct": -76.66328157425679,
+   "upside_pct": -76.33667362243301,
    "last_impact": "neutral",
    "last_memo": "Microsoft announced it is reorganizing how it groups and reports its businesses, moving from three divisions to two starting next year: one focused on AI agents and cloud infrastructure, and one covering devices and consumer products. This is an internal accounting and reporting ",
    "risks": [
@@ -703,11 +703,11 @@
     71.0,
     71.0
    ],
-   "price": 253.28,
+   "price": 250.87,
    "fair_low": 45.583093976426824,
    "fair_base": 25.260308373986998,
    "fair_high": 96.7446150462125,
-   "upside_pct": -90.02672600521676,
+   "upside_pct": -89.93091705903974,
    "last_impact": "weakens",
    "last_memo": "The US government's consumer protection regulator has sued Amazon over how it runs its advertising business. Amazon sells ads to brands that want to reach shoppers on its platform, and this is one of its most profitable businesses because Amazon knows exactly what people are shop",
    "risks": [
@@ -725,7 +725,7 @@
      "source": "yfinance"
     }
    ],
-   "position_value": 3799.2,
+   "position_value": 3763.05,
    "thesis_needed": false
   },
   {
@@ -825,11 +825,11 @@
     79.0,
     79.0
    ],
-   "price": 659.14,
+   "price": 657.72,
    "fair_low": 283.27570906816527,
    "fair_base": 480.6759824846116,
    "fair_high": 938.8789093892731,
-   "upside_pct": -27.07528256749527,
+   "upside_pct": -26.91784004065384,
    "last_impact": "neutral",
    "last_memo": "Meta announced a new AI model focused on coding, which briefly pushed the stock up. This fits the pattern of Meta regularly releasing open-source AI tools to stay competitive and attract developers. However, a coding model is not the same as improvements to Meta's ad targeting or",
    "risks": [
@@ -847,7 +847,7 @@
      "source": "yfinance"
     }
    ],
-   "position_value": 10546.24,
+   "position_value": 10523.52,
    "thesis_needed": false
   },
   {
@@ -947,11 +947,11 @@
     67.0,
     67.0
    ],
-   "price": 236.81,
+   "price": 242.97,
    "fair_low": 10.949689651267592,
    "fair_base": 13.32674350181017,
    "fair_high": 18.90519729133836,
-   "upside_pct": -94.37238988986522,
+   "upside_pct": -94.51506626257967,
    "last_impact": "strengthens",
    "last_memo": "Shopify just reported that its business-to-business sales volume \u2014 think brands selling wholesale to retailers or managing corporate buyer accounts \u2014 grew 76% in the most recent quarter. This matters because B2B commerce is stickier than regular consumer sales: once a business bu",
    "risks": [
@@ -969,7 +969,7 @@
      "source": "yfinance"
     }
    ],
-   "position_value": 9472.4,
+   "position_value": 9718.8,
    "thesis_needed": false
   },
   {
@@ -1069,11 +1069,11 @@
     63.0,
     63.0
    ],
-   "price": 108.63,
+   "price": 107.81,
    "fair_low": 134.93387222845283,
    "fair_base": 244.5777660864357,
    "fair_high": 293.254208866486,
-   "upside_pct": 125.14753391000251,
+   "upside_pct": 126.8600000801741,
    "last_impact": "neutral",
    "last_memo": "",
    "risks": [],
@@ -1086,7 +1086,7 @@
      "source": "yfinance"
     }
    ],
-   "position_value": 1629.4499999999998,
+   "position_value": 1617.15,
    "thesis_needed": true
   },
   {
@@ -1186,11 +1186,11 @@
     63.0,
     63.0
    ],
-   "price": 240.04,
+   "price": 240.93,
    "fair_low": 153.16185132341965,
    "fair_base": 442.1723674459712,
    "fair_high": 558.6791688719069,
-   "upside_pct": 84.20778513829829,
+   "upside_pct": 83.52731807826802,
    "last_impact": "neutral",
    "last_memo": "",
    "risks": [],
@@ -1203,7 +1203,7 @@
      "source": "yfinance"
     }
    ],
-   "position_value": 8401.4,
+   "position_value": 8432.550000000001,
    "thesis_needed": true
   },
   {
@@ -1303,11 +1303,11 @@
     63.0,
     63.0
    ],
-   "price": 59.41,
+   "price": 58.57,
    "fair_low": 19.76094849046932,
    "fair_base": 128.24801918364437,
    "fair_high": 182.92669381462983,
-   "upside_pct": 115.86941454914053,
+   "upside_pct": 118.9653733714263,
    "last_impact": "neutral",
    "last_memo": "",
    "risks": [],
@@ -1427,11 +1427,11 @@
     63.0,
     63.0
    ],
-   "price": 60.23,
+   "price": 57.61,
    "fair_low": 20.954766989044305,
    "fair_base": 91.78866069242784,
    "fair_high": 121.80108487076996,
-   "upside_pct": 52.39691298759397,
+   "upside_pct": 59.32765265132414,
    "last_impact": "neutral",
    "last_memo": "",
    "risks": [],
@@ -1544,11 +1544,11 @@
     58.9,
     58.9
    ],
-   "price": 270.75,
+   "price": 265.64,
    "fair_low": 75.88975904983143,
    "fair_base": 288.76723749283656,
    "fair_high": 396.2155599917561,
-   "upside_pct": 6.654566017668162,
+   "upside_pct": 8.706233057083491,
    "last_impact": "neutral",
    "last_memo": "IBM announced a new mainframe computer built on cutting-edge 2nm chip technology. This is genuinely impressive engineering, but it mostly helps IBM keep the customers it already has \u2014 companies that run their most critical operations on IBM mainframes are not going to switch anyw",
    "risks": [
@@ -1666,11 +1666,11 @@
     55.0,
     55.0
    ],
-   "price": 175.89,
+   "price": 177.96,
    "fair_low": 8.513200460432843,
    "fair_base": 21.022159845150256,
    "fair_high": 26.091488815817534,
-   "upside_pct": -88.04812107274418,
+   "upside_pct": -88.1871432652561,
    "last_impact": "strengthens",
    "last_memo": "Palantir's consulting partner PwC decided to use Palantir's AI software more broadly, which is a good sign \u2014 it means PwC finds the product valuable enough to deepen its commitment rather than walk away. This is exactly the kind of customer behavior the investment thesis is built",
    "risks": [
@@ -1688,7 +1688,7 @@
      "source": "yfinance"
     }
    ],
-   "position_value": 26383.499999999996,
+   "position_value": 26694.0,
    "thesis_needed": false
   },
   {
@@ -1788,11 +1788,11 @@
     55.0,
     55.0
    ],
-   "price": 93.58,
+   "price": 90.46,
    "fair_low": 187.86481311681231,
    "fair_base": 462.3193881896702,
    "fair_high": 557.1102271011601,
-   "upside_pct": 394.0365336500002,
+   "upside_pct": 411.07604265937454,
    "last_impact": "weakens",
    "last_memo": "Lululemon just reported a quarter where sales in North America \u2014 its biggest and most profitable region \u2014 actually shrank compared to a year ago, while costs kept rising. That's a bad combination: you're making less money on the top line while spending more to run the business. T",
    "risks": [
@@ -1910,7 +1910,7 @@
     50.0,
     50.0
    ],
-   "price": 23.69,
+   "price": 23.61,
    "fair_low": null,
    "fair_base": null,
    "fair_high": null,
@@ -1919,7 +1919,7 @@
    "last_memo": "",
    "risks": [],
    "catalysts": [],
-   "position_value": 923.9100000000001,
+   "position_value": 920.79,
    "thesis_needed": true
   },
   {
@@ -2019,11 +2019,11 @@
     43.0,
     43.0
    ],
-   "price": 332.67,
+   "price": 327.68,
    "fair_low": 71.13988561389316,
    "fair_base": 71.65613565509136,
    "fair_high": 72.81648162570849,
-   "upside_pct": -78.46029529110189,
+   "upside_pct": -78.13228282010152,
    "last_impact": "neutral",
    "last_memo": "",
    "risks": [],
@@ -2136,11 +2136,11 @@
     43.0,
     43.0
    ],
-   "price": 1036.56,
+   "price": 1011.81,
    "fair_low": 261.28214962524146,
    "fair_base": 665.4534440824982,
    "fair_high": 793.3590907197662,
-   "upside_pct": -35.801743837067,
+   "upside_pct": -34.23138295900433,
    "last_impact": "neutral",
    "last_memo": "",
    "risks": [],
@@ -2253,11 +2253,11 @@
     43.0,
     55.0
    ],
-   "price": 86.46,
+   "price": 86.07,
    "fair_low": 39.393371126633845,
    "fair_base": 61.48046593008914,
    "fair_high": 78.67836828306274,
-   "upside_pct": -28.891434270079642,
+   "upside_pct": -28.569227454294012,
    "last_impact": "neutral",
    "last_memo": "",
    "risks": [],
@@ -2270,7 +2270,7 @@
      "source": "yfinance"
     }
    ],
-   "position_value": 8646.0,
+   "position_value": 8607.0,
    "thesis_needed": true
   },
   {
@@ -2370,11 +2370,11 @@
     40.8,
     40.8
    ],
-   "price": 91.82,
+   "price": 92.11,
    "fair_low": 16.869026547853803,
    "fair_base": 50.53359198382133,
    "fair_high": 61.58315607551296,
-   "upside_pct": -44.9645044828781,
+   "upside_pct": -45.137778760372015,
    "last_impact": "neutral",
    "last_memo": "",
    "risks": [],
@@ -2487,7 +2487,7 @@
     40.0,
     40.0
    ],
-   "price": 146.95,
+   "price": 149.25,
    "fair_low": null,
    "fair_base": null,
    "fair_high": null,
@@ -2604,11 +2604,11 @@
     34.6,
     34.6
    ],
-   "price": 339.82,
+   "price": 337.76,
    "fair_low": 129.9653683256448,
    "fair_base": 203.68525014913507,
    "fair_high": 238.61972055485128,
-   "upside_pct": -40.06084098960182,
+   "upside_pct": -39.695271746466396,
    "last_impact": "weakens",
    "last_memo": "UnitedHealth is scrapping about a third of the pre-approval checks it requires before paying for medical procedures. These pre-approvals are how the company controls which treatments it pays for \u2014 removing them means more medical bills get paid without review, which likely means ",
    "risks": [
@@ -2626,7 +2626,7 @@
      "source": "yfinance"
     }
    ],
-   "position_value": 5810.9220000000005,
+   "position_value": 5775.696,
    "thesis_needed": false
   },
   {
@@ -2726,11 +2726,11 @@
     32.3,
     32.3
    ],
-   "price": 362.57,
+   "price": 366.18,
    "fair_low": 15.833872651810658,
    "fair_base": 16.467906430179973,
    "fair_high": 16.796062244453463,
-   "upside_pct": -95.45800633527871,
+   "upside_pct": -95.50278375930418,
    "last_impact": "neutral",
    "last_memo": "Tesla just started giving actual public rides in its Cybercab \u2014 a car with no steering wheel \u2014 which is genuinely significant because the entire long-term investment case assumes Tesla eventually runs a profitable robotaxi network. That's the first concrete proof it can work in t",
    "risks": [
@@ -2848,11 +2848,11 @@
     28.0,
     28.0
    ],
-   "price": 34.52,
+   "price": 33.8,
    "fair_low": 21.52077151717301,
    "fair_base": 23.564275677321355,
    "fair_high": 24.634502146463557,
-   "upside_pct": -31.737324225604425,
+   "upside_pct": -30.283208055262257,
    "last_impact": "neutral",
    "last_memo": "",
    "risks": [],
@@ -2965,7 +2965,7 @@
     20.3,
     20.3
    ],
-   "price": 8.62,
+   "price": 8.77,
    "fair_low": null,
    "fair_base": null,
    "fair_high": null,
@@ -3082,7 +3082,7 @@
     25.0,
     25.0
    ],
-   "price": 28.4,
+   "price": 29.76,
    "fair_low": null,
    "fair_base": null,
    "fair_high": null,
@@ -3199,7 +3199,7 @@
     25.0,
     25.0
    ],
-   "price": 11.54,
+   "price": 11.84,
    "fair_low": null,
    "fair_base": null,
    "fair_high": null,
@@ -3316,7 +3316,7 @@
     20.0,
     20.0
    ],
-   "price": 25.73,
+   "price": 25.5,
    "fair_low": null,
    "fair_base": null,
    "fair_high": null,
@@ -3433,7 +3433,7 @@
     9.6,
     14.4
    ],
-   "price": 9.98,
+   "price": 10.69,
    "fair_low": null,
    "fair_base": null,
    "fair_high": null,
@@ -3550,7 +3550,7 @@
     13.0,
     13.0
    ],
-   "price": 23.43,
+   "price": 22.98,
    "fair_low": null,
    "fair_base": null,
    "fair_high": null,
@@ -3672,7 +3672,7 @@
     5.0,
     5.0
    ],
-   "price": 2.4,
+   "price": 2.49,
    "fair_low": null,
    "fair_base": null,
    "fair_high": null,
@@ -3689,7 +3689,7 @@
      "source": "yfinance"
     }
    ],
-   "position_value": 240.0,
+   "position_value": 249.00000000000003,
    "thesis_needed": true
   }
  ],
