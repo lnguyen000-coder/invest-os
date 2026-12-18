@@ -666,3 +666,7 @@
 {"ts": "2026-12-17T17:21:05+00:00", "kind": "alert", "symbol": "IREN", "summary": "Price moved +9.9% without an identified material driver", "price": 13.505}
 {"ts": "2026-12-17T17:21:06+00:00", "kind": "alert", "symbol": "ASTS", "summary": "Price moved +11.2% without an identified material driver", "price": 25.6}
 {"ts": "2026-12-17T17:21:22+00:00", "kind": "alert", "symbol": "NVDA", "summary": "Price moved +10.2% without an identified material driver", "price": 135.82}
+{"ts": "2026-12-18T16:56:13+00:00", "kind": "alert", "symbol": "PLTR", "summary": "Price moved +5.1% without an identified material driver", "price": 204.675}
+{"ts": "2026-12-18T16:56:33+00:00", "kind": "alert", "symbol": "QBTS", "summary": "Price moved +7.8% without an identified material driver", "price": 10.0501}
+{"ts": "2026-12-18T16:56:37+00:00", "kind": "alert", "symbol": "IONQ", "summary": "Price moved +7.2% without an identified material driver", "price": 35.415}
+{"ts": "2026-12-18T16:56:39+00:00", "kind": "alert", "symbol": "RGTI", "summary": "Price moved +10.4% without an identified material driver", "price": 12.4229}
