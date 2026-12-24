@@ -678,3 +678,4 @@
 {"ts": "2026-12-22T18:16:38+00:00", "kind": "alert", "symbol": "ASTS", "summary": "Price moved -8.1% without an identified material driver", "price": 30.175}
 {"ts": "2026-12-23T18:13:57+00:00", "kind": "alert", "symbol": "SPCX", "summary": "Price moved +5.0% without an identified material driver", "price": 157.9072}
 {"ts": "2026-12-23T18:14:02+00:00", "kind": "alert", "symbol": "RGTI", "summary": "Price moved -5.5% without an identified material driver", "price": 10.765}
+{"ts": "2026-12-24T17:56:37+00:00", "kind": "alert", "symbol": "IREN", "summary": "Price moved +8.3% without an identified material driver", "price": 13.7001}
