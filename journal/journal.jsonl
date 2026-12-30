@@ -683,3 +683,6 @@
 {"ts": "2026-12-28T21:42:04+00:00", "kind": "alert", "symbol": "QBTS", "summary": "Price moved -5.0% without an identified material driver", "price": 8.72}
 {"ts": "2026-12-28T21:42:10+00:00", "kind": "alert", "symbol": "RGTI", "summary": "Price moved -5.1% without an identified material driver", "price": 10.23}
 {"ts": "2026-12-29T19:09:00+00:00", "kind": "alert", "symbol": "IONQ", "summary": "Price moved +7.6% without an identified material driver", "price": 31.81}
+{"ts": "2026-12-30T23:21:23+00:00", "kind": "alert", "symbol": "IMSR", "summary": "Price moved -5.7% without an identified material driver", "price": 2.67}
+{"ts": "2026-12-30T23:21:35+00:00", "kind": "alert", "symbol": "IONQ", "summary": "Price moved +5.8% without an identified material driver", "price": 33.92}
+{"ts": "2026-12-30T23:21:40+00:00", "kind": "alert", "symbol": "IREN", "summary": "Price moved -7.6% without an identified material driver", "price": 13.04}
